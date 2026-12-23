@@ -1,0 +1,28 @@
+{
+  "model": "models/tur-v4.pt",
+  "taban": "yolo11s-cls",
+  "veri": "tur_v2",
+  "imgsz": 224,
+  "hazirlik": "kare",
+  "ayarlar": {
+    "tur": 50,
+    "sabir": 15,
+    "optimizer": "AdamW",
+    "lr0": 0.0005,
+    "cos_lr": true,
+    "warmup_epochs": 3,
+    "hsv_h": 0.02,
+    "hsv_s": 0.6,
+    "hsv_v": 0.5,
+    "scale": 0.4,
+    "degrees": 5,
+    "translate": 0.1,
+    "erasing": 0.3
+  },
+  "siniflar": {
+    "0": "kano_sup",
+    "1": "motoryat",
+    "2": "sisme_bot",
+    "3": "yelkenli"
+  }
+}
